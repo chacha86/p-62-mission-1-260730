@@ -1,14 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Question Detail</title>
-    <link rel="stylesheet" type="text/css" th:href="@{/bootstrap.min.css}">
-</head>
+<html layout:decorate="~{layout}" xmlns:layout="http://www.w3.org/1999/xhtml">
 <body>
-<div class="container my-3">
+<div layout:fragment="content" class="container my-3">
     <h2 class="border-bottom py-2" th:text="${question.subject}"></h2>
-    <div class="card my-3">
+    <div class="card my-3">x
         <div class="card-body">
             <div class="card-text" style="white-space: pre-line" th:text="${question.content}"></div>
             <div class="d-flex justify-content-end">
