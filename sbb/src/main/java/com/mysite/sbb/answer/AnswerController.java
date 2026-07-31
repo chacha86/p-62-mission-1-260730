@@ -2,9 +2,11 @@ package com.mysite.sbb.answer;
 
 import com.mysite.sbb.question.Question;
 import com.mysite.sbb.question.QuestionService;
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
+import org.springframework.validation.BindingResult;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
@@ -19,9 +21,15 @@ public class AnswerController {
     @RequestMapping("/create/{id}")
     public String createAnswer(Model model,
                                @PathVariable("id") Integer id,
-                               @RequestParam("content") String content) {
+                               @Valid AnswerForm answerForm,
+                               BindingResult bindingResult) {
         Question q = questionService.getQuestion(id);
-        answerService.create(content, q);
+        if (bindingResult.hasErrors()){
+            model.addAttribute("question", q);
+            return "question_detail";
+        }
+
+        answerService.create(answerForm.getContent(), q);
         return "redirect:/question/detail/" + id;
     }
 }
