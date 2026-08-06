@@ -11,8 +11,14 @@ spring:
     username: sa
     password:
   jpa:
+    show-sql: true                    # Spring Boot 표준 SQL 출력 옵션
     hibernate:
       ddl-auto: update
     properties:
       hibernate:
-        dialect: org.hibernate.dialect.H2Dialect
+        format_sql: true              # SQL 줄바꿈 및 가독성 정렬
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG          # 실행되는 SQL 쿼리 출력
+    org.hibernate.orm.jdbc.bind: TRACE
