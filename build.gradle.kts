@@ -19,6 +19,8 @@ repositories {
 }
 
 dependencies {
+    implementation("org.springframework.boot:spring-boot-starter-thymeleaf")
+    implementation("nz.net.ultraq.thymeleaf:thymeleaf-layout-dialect")
     implementation("org.springframework.boot:spring-boot-h2console")
     implementation("org.springframework.boot:spring-boot-starter-data-jpa")
     implementation("org.springframework.boot:spring-boot-starter-webmvc")
@@ -32,6 +34,7 @@ dependencies {
     testImplementation ("org.junit.jupiter:junit-jupiter")
     testAnnotationProcessor("org.projectlombok:lombok")
     implementation ("nz.net.ultraq.thymeleaf:thymeleaf-layout-dialect:4.0.0")
+
 
 }
 

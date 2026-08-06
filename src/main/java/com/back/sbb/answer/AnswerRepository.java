@@ -1,4 +1,4 @@
-package com.back.sbb;
+package com.back.sbb.answer;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 

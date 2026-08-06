@@ -1,5 +1,6 @@
-package com.back.sbb;
+package com.back.sbb.question;
 
+import com.back.sbb.answer.Answer;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;

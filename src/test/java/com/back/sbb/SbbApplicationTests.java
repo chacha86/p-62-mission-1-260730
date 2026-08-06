@@ -1,5 +1,8 @@
 package com.back.sbb;
 
+import com.back.sbb.answer.Answer;
+import com.back.sbb.question.Question;
+import com.back.sbb.question.QuestionRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -29,5 +32,5 @@ class SbbApplicationTests {
 
     assertEquals(1, answerList.size());
     assertEquals("네 자동으로 생성됩니다.", answerList.get(0).getContent());
-}
+    }
 }
