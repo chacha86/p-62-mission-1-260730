@@ -33,7 +33,7 @@ dependencies {
     testCompileOnly("org.projectlombok:lombok")
     testImplementation ("org.junit.jupiter:junit-jupiter")
     testAnnotationProcessor("org.projectlombok:lombok")
-
+    implementation ("org.springframework.boot:spring-boot-starter-validation")
 }
 
 tasks.withType<Test> {
