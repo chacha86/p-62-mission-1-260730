@@ -32,10 +32,10 @@ dependencies {
 	testAnnotationProcessor("org.projectlombok:lombok")
 	testImplementation("org.junit.jupiter:junit-jupiter")
 	testRuntimeOnly ("org.junit.platform:junit-platform-launcher")
-	// Source: https://mvnrepository.com/artifact/org.assertj/assertj-core
 	testImplementation("org.assertj:assertj-core:3.27.7")
 	implementation ("org.springframework.boot:spring-boot-starter-thymeleaf")
 	implementation ("nz.net.ultraq.thymeleaf:thymeleaf-layout-dialect")
+	implementation ("org.springframework.boot:spring-boot-starter-validation")
 }
 
 tasks.withType<Test> {
