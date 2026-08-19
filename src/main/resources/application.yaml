@@ -1,6 +1,6 @@
 spring:
   application:
-    name: p-63-260804
+    name: jump-to-sptringboot
   output:
     ansi:
       enabled: always
