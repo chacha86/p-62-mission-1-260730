@@ -1,14 +1,5 @@
-<link rel="stylesheet" type="text/css" th:href="@{/bootstrap.min.css}">
-<div class="container my-3">
-
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>Title</title>
-    </head>
-
-    <body>
+<html layout:decorate="~{layout}" xmlns:layout="http://www.w3.org/1999/xhtml" lang="">
+<div layout:fragment="content" class="container my-3">
     <h2>Hello Template</h2>
 
     <table class="table">
@@ -28,9 +19,6 @@
             <td th:text="${#temporals.format(question.createDate, 'yyyy-MM-dd HH:mm')}"></td>
         </tr>
         </tbody>
-        <!--/*         <td>[[${question.subject}]]</td>*/-->
-        <!--/*        <td>[[${question.createDate}]]</td>*/-->
     </table>
-    </body>
-    </html>
 </div>
+</html>
